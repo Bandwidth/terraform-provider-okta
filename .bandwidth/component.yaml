@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  schemaVersion: v1.0.0
+  name: terraform-provider-okta
+  description: Forked from https://github.com/okta/terraform-provider-okta
+  annotations:
+    github.com/project-slug: Bandwidth/terraform-provider-okta
+    bandwidth.com/environment: non-production
+  organization: BW
+  costCenter: Development - Software Infra
+  platformType: N/A
+  buildPlatform: N/A
+spec:
+  type: Infrastructure as Code
+  owner: github/band-swi
+  lifecycle: Prototype
+  dependsOn:
+    - resource:platform/N/A
+    - resource:cost-center/Development - Software Infra
